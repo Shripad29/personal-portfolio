@@ -1,16 +1,42 @@
-# React + Vite
+# Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A professional, responsive personal portfolio built with **React** and **Tailwind CSS** to showcase my frontend development skills, experience, and selected projects.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[View Portfolio](ADD_YOUR_LIVE_VERCEL_URL_HERE)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Responsive design for desktop, tablet, and mobile devices.
+- Light and dark theme with saved user preference.
+- Mobile-friendly navigation.
+- Dedicated sections for About, Skills, Projects, Experience, and Contact.
+- Reusable and component-based React architecture.
+- Clean UI with smooth navigation and subtle transitions.
 
-## Expanding the Oxlint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- **Frontend:** React, JavaScript
+- **Styling:** Tailwind CSS v4
+- **Build Tool:** Vite
+- **Icons:** Lucide React
+- **Version Control:** Git and GitHub
+
+## Featured Project
+
+### FinPulse — B2B Fintech Transaction Dashboard
+
+A fintech dashboard designed to monitor transaction activity and visualize payment performance through interactive charts and key performance indicators.
+
+- [Live Demo](https://getfinpulse.vercel.app/)
+- [GitHub Repository](https://github.com/Shripad29/FinPulse)
+
+## Contact
+
+- **GitHub:** [Shripad](https://github.com/Shripad29)
+- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/shrimahi28/)
+
+---
+
+Built with React and Tailwind CSS.
