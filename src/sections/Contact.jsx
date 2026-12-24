@@ -4,7 +4,7 @@ import Container from "../components/Container";
 const contactLinks = [
   {
     label: "Email",
-    value: "mahindrakarshripad@gmail.com",
+    value: "Send me an email",
     href: "mailto:mahindrakarshripad@gmail.com",
   },
   {
